@@ -21,7 +21,7 @@
       }
     },
     {
-      "type": "minecraft:biome"
+      "type": "biome_based:surface_biome"
     }
   ]
 }
